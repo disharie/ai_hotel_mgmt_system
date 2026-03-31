@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel System</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+<h1>🏨 Hotel Rooms</h1>
+
+<div class="container">
+    {% for room in rooms %}
+        <div class="card">
+            <h2>{{ room[1] }}</h2>
+        </div>
+    {% endfor %}
+</div>
+
+<a href="/book" class="btn">Book Room</a>
+
+</body>
+</html>
